@@ -1,6 +1,6 @@
 {
     "name": "AzureCommunicationCalling",
-    "version": "3.0.1",
+    "version": "3.0.2-beta.1",
     "summary": "Azure Communication Calling Service client library for iOS",
     "description": "This package contains the Calling client library for Azure Communication\nServices.",
     "homepage": "https://github.com/Azure/SwiftPM-AzureCommunicationCalling",
@@ -17,7 +17,7 @@
     },
     "swift_version": "5.5",
     "source": {
-      "http": "https://github.com/Azure/Communication/releases/download/v3.0.1/AzureCommunicationCalling-3.0.1.zip"
+      "http": "https://github.com/Azure/Communication/releases/download/v3.0.2-beta.1/AzureCommunicationCalling-3.0.2-beta.1.zip"
     },
     "source_files": "AzureCommunicationCalling.xcframework/*/AzureCommunicationCalling.framework/Headers/*.h",
     "public_header_files": "AzureCommunicationCalling.xcframework/*/AzureCommunicationCalling.framework/Headers/*.h",
