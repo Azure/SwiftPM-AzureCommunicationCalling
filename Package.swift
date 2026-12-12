@@ -56,8 +56,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AzureCommunicationCalling",
-            url: "https://github.com/Azure/Communication/releases/download/v3.0.2/AzureCommunicationCalling-3.0.2.zip",
-            checksum: "b6418069ff260845cc2605405b6698ef233b18eef559a7966726b292134e9bca"
+            url: "https://github.com/Azure/Communication/releases/download/v0.2.4/AzureCommunicationCalling-0.2.4.zip",
+            checksum: "74b14d61614bc44cb8c450b6c060844c0857ff9b08469db1978eb6c14f2d7d64"
         )
     ]
 )

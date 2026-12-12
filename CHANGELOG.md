@@ -1,5 +1,8 @@
 # Release History
 
+## 0.2.4 (2026-12-12)
+### Azure Communication Calling iOS SDK 0.2.4.
+
 ## 3.0.2 (2026-12-11)
 ### Azure Communication Calling iOS SDK 3.0.2.
 
